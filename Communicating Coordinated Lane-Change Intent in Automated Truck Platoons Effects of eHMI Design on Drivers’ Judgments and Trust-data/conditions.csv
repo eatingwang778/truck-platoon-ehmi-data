@@ -1,0 +1,9 @@
+condition_id,traffic_scenario,spatial_configuration,state_coding
+C01,single_sided,independent,platoon_level
+C02,single_sided,independent,current_vehicle
+C03,single_sided,platoon_linked,platoon_level
+C04,single_sided,platoon_linked,current_vehicle
+C05,two_sided,independent,platoon_level
+C06,two_sided,independent,current_vehicle
+C07,two_sided,platoon_linked,platoon_level
+C08,two_sided,platoon_linked,current_vehicle
